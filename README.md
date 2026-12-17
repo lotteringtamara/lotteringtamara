@@ -1,6 +1,6 @@
 - 👋 Hi! I’m @lotteringtamara
-- 👀 I’m interested in the intersection of data science, design and society.
-- 🌱 I’m currently learning deep learning for natural language processing.
+- 🌱 I’m currently experimenting with building building multi-agent AI systems.
+-  👀 I’m interested in the intersection of data science, design and society.
 - 💞️ I’m looking to collaborate on projects in the space of fairness in AI.
 - 📫 If you'd like to jam on a project, give me a shout at lotteringtamara@gmail.com
 
